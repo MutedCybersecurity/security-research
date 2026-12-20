@@ -14,6 +14,11 @@ Muted Cybersecurity studies security boundaries in open source software and work
 
 | Project | Advisory | Public credit |
 | --- | --- | --- |
+| Apache Pinot | [CVE-2026-148700](https://www.cve.org/CVERecord?id=CVE-2026-148700) | Finder |
+| ISC Stork | [CVE-2026-112196](https://www.cve.org/CVERecord?id=CVE-2026-112196) | Reporter |
+| Apache APISIX | [CVE-2026-124726](https://www.cve.org/CVERecord?id=CVE-2026-124726) | Reporter |
+| Apache Storm | [CVE-2026-124496](https://www.cve.org/CVERecord?id=CVE-2026-124496) | Finder |
+| Apache Storm | [CVE-2026-124495](https://www.cve.org/CVERecord?id=CVE-2026-124495) | Finder |
 | Apache OFBiz | [CVE-2026-114277](https://www.cve.org/CVERecord?id=CVE-2026-114277) | Reporter |
 | Apache OFBiz | [CVE-2026-114233](https://www.cve.org/CVERecord?id=CVE-2026-114233) | Reporter |
 | Apache Syncope | [CVE-2026-113511](https://www.cve.org/CVERecord?id=CVE-2026-113511) | Finder |

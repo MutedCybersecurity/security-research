@@ -14,6 +14,11 @@ Muted Cybersecurity estudia límites de seguridad en software de código abierto
 
 | Proyecto | Aviso | Crédito público |
 | --- | --- | --- |
+| Apache Pinot | [CVE-2026-148700](https://www.cve.org/CVERecord?id=CVE-2026-148700) | Descubridor |
+| ISC Stork | [CVE-2026-112196](https://www.cve.org/CVERecord?id=CVE-2026-112196) | Reportero |
+| Apache APISIX | [CVE-2026-124726](https://www.cve.org/CVERecord?id=CVE-2026-124726) | Reportero |
+| Apache Storm | [CVE-2026-124496](https://www.cve.org/CVERecord?id=CVE-2026-124496) | Descubridor |
+| Apache Storm | [CVE-2026-124495](https://www.cve.org/CVERecord?id=CVE-2026-124495) | Descubridor |
 | Apache OFBiz | [CVE-2026-114277](https://www.cve.org/CVERecord?id=CVE-2026-114277) | Reportero |
 | Apache OFBiz | [CVE-2026-114233](https://www.cve.org/CVERecord?id=CVE-2026-114233) | Reportero |
 | Apache Syncope | [CVE-2026-113511](https://www.cve.org/CVERecord?id=CVE-2026-113511) | Descubridor |

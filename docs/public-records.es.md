@@ -4,6 +4,11 @@ Estas notas dan contexto a nuestros créditos públicos como reportero. El aviso
 
 | Publicación | Proyecto | Aviso público | Límite descrito en el aviso |
 | --- | --- | --- | --- |
+| 2026-12-17 | Apache Pinot | [CVE-2026-148700](https://www.cve.org/CVERecord?id=CVE-2026-148700) | El registro CVE acredita a Javier García Herrera como descubridor de un problema al aplicar políticas de filas en consultas de una sola etapa sobre tablas lógicas. |
+| 2026-12-09 | ISC Stork | [CVE-2026-112196](https://www.cve.org/CVERecord?id=CVE-2026-112196) | El registro CVE agradece a Muted Cybersecurity el reporte de una exposición no autenticada del flujo de eventos del servidor. |
+| 2026-11-13 | Apache APISIX | [CVE-2026-124726](https://www.cve.org/CVERecord?id=CVE-2026-124726) | El registro CVE acredita a Javier García Herrera como reportero de un problema de autorización de rutas en openapi-to-mcp. |
+| 2026-11-11 | Apache Storm | [CVE-2026-124496](https://www.cve.org/CVERecord?id=CVE-2026-124496) | El registro CVE acredita a Javier García Herrera como descubridor de un bypass de autorización de suplantación en DRPC HTTP. |
+| 2026-11-11 | Apache Storm | [CVE-2026-124495](https://www.cve.org/CVERecord?id=CVE-2026-124495) | El registro CVE acredita a Javier García Herrera como descubridor de un problema de enlaces simbólicos en Logviewer entre límites ACL de topologías. |
 | 2026-11-05 | Apache OFBiz | [CVE-2026-114277](https://www.cve.org/CVERecord?id=CVE-2026-114277) | El registro CVE acredita a Muted Cybersecurity como reportero de un problema de asociación de identidades en el inicio de sesión social. |
 | 2026-11-05 | Apache OFBiz | [CVE-2026-114233](https://www.cve.org/CVERecord?id=CVE-2026-114233) | El registro CVE acredita a Javier García Herrera de Muted Cybersecurity como reportero de un problema de autorización en Order Manager. |
 | 2026-11-02 | Apache Syncope | [CVE-2026-113511](https://www.cve.org/CVERecord?id=CVE-2026-113511) | El registro CVE acredita a Muted Cybersecurity como descubridor de un problema de autorización al actualizar Realm. |

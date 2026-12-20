@@ -4,6 +4,11 @@ These notes provide context for our published reporter credits. Each upstream ad
 
 | Published | Project | Public record | Boundary described by the advisory |
 | --- | --- | --- | --- |
+| 2026-12-17 | Apache Pinot | [CVE-2026-148700](https://www.cve.org/CVERecord?id=CVE-2026-148700) | The CVE record credits Javier García Herrera as a finder for a row-level policy enforcement issue in single-stage logical-table queries. |
+| 2026-12-09 | ISC Stork | [CVE-2026-112196](https://www.cve.org/CVERecord?id=CVE-2026-112196) | The CVE record thanks Muted Cybersecurity for reporting an unauthenticated server-sent event stream disclosure. |
+| 2026-11-13 | Apache APISIX | [CVE-2026-124726](https://www.cve.org/CVERecord?id=CVE-2026-124726) | The CVE record credits Javier García Herrera as reporter for an openapi-to-mcp path authorization issue. |
+| 2026-11-11 | Apache Storm | [CVE-2026-124496](https://www.cve.org/CVERecord?id=CVE-2026-124496) | The CVE record credits Javier García Herrera as finder for a DRPC HTTP impersonation authorization bypass. |
+| 2026-11-11 | Apache Storm | [CVE-2026-124495](https://www.cve.org/CVERecord?id=CVE-2026-124495) | The CVE record credits Javier García Herrera as finder for a Logviewer symlink issue across topology ACL boundaries. |
 | 2026-11-05 | Apache OFBiz | [CVE-2026-114277](https://www.cve.org/CVERecord?id=CVE-2026-114277) | The CVE record credits Muted Cybersecurity as reporter for a social-login identity binding issue. |
 | 2026-11-05 | Apache OFBiz | [CVE-2026-114233](https://www.cve.org/CVERecord?id=CVE-2026-114233) | The CVE record credits Javier García Herrera of Muted Cybersecurity as reporter for an Order Manager authorization issue. |
 | 2026-11-02 | Apache Syncope | [CVE-2026-113511](https://www.cve.org/CVERecord?id=CVE-2026-113511) | The CVE record credits Muted Cybersecurity as finder for a Realm update authorization issue. |
